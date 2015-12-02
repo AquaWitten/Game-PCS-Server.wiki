@@ -29,3 +29,5 @@ For most of the variables there are some getters and/or setters.
 
 ###setupPhase
 This method is run prior to the beginning of the actual game. It takes care of the various setups of the game before it can start. This includes things such as placing the initial research station on Atlanta, handing out cards to players and shuffling the epidemic cards into the player deck and doing the initial infection of 9 cities.
+
+[[Click here to return to the home page.|Home]]

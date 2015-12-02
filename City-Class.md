@@ -21,3 +21,5 @@ This method is called when a player places a research station on a city, it move
 
 ###getters and setters
 There are getters and setters for most of the variables in the city in order for the other classes to get information out of the city class.
+
+[[CLick here to return to the home page|Home]]

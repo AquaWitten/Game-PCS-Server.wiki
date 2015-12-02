@@ -1,3 +1,3 @@
 stuff
 
-[[CLick here to return to the home page|Home]]
+[[Click here to return to the home page.|Home]]

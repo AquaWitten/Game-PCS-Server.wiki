@@ -3,10 +3,10 @@ The class called GameBoard contain the majority of the functions of the server. 
 ##Methods
 
 ###activateEpidemicCard
-When an epidemic card is drawn from the player deck pile this method will be called. First in this method, like other methods that at some point will add disease cubes to a city, it will go through all the cities in a for-loop and set the recentOutbreak boolean to false, you can read more about this booleans function in the [[City class|City class]].
+When an epidemic card is drawn from the player deck pile this method will be called. First in this method, like other methods that at some point will add disease cubes to a city, it will go through all the cities in a for-loop and set the recentOutbreak boolean to false, you can read more about this booleans function in the [[city class|City Class]].
 
 Afterwards the method goes through the different stages of an epidemic card: Increase, Infect, Intensify.
 Increase increases the infection rate. Infect moves a card from the bottom of the infection deck to the discard pile and adds cubes. Intensify shuffles the discard pile and places it on top of the infection deck.
 
 ###drawInfectionCard
-This method is called in order to draw an infection card. Just like in the activateEpidemicCard method the recentOutbreak boolean is reset on all the cities. Thereafter the infection will be done, this is done when the method goes through an array containing all the cities looking for a city with a name that matches the one on the card, see [[InfectionCard class|InfectionCard class]] for more information on the card. When this is done the addCube method in the [[City class|City class]] is called on the correct city. Lastly the card drawn is moved to the discard pile.
+This method is called in order to draw an infection card. Just like in the activateEpidemicCard method the recentOutbreak boolean is reset on all the cities. Thereafter the infection will be done, this is done when the method goes through an array containing all the cities looking for a city with a name that matches the one on the card, see [[infectionCard class|InfectionCard Class]] for more information on the card. When this is done the addCube method in the [[city class|City Class]] is called on the correct city. Lastly the card drawn is moved to the discard pile.

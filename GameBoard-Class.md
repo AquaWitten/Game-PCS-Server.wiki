@@ -1,9 +1,5 @@
 The class called GameBoard contain the majority of the functions of the server. Other classes will be instantiated in the gameboard class and from there they will be used to work the game. All important variables and objects are contained in the GameBoard class, for example the different cards, the cities and the markers are all created and instantiated in the gameBoard class. In order to keep everything in the GameBoard class static we create a static instance of the gameBoard class and sets it equals to itself. This way it is also possible to refer to anything in the class through using GameBoard.gameBoard.
 
-
-***
-
-
 ##Methods
 
 ###activateEpidemicCard

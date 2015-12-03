@@ -1,6 +1,7 @@
 This class is used to keep track of the status of each client and the status of the lobby during the lobby phase of the game.
 
 #Methods
+List of methods used by the LobbyStatus class.
 ##changePlayerStatus
 Will change the status of a player based on the argument that is passed when the method is called.
 

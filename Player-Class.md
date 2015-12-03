@@ -32,4 +32,7 @@ Removes on cube of color from currentCity.
 ##drawCard
 Check if there are more cards in player deck, if there are draw a card from the player deck. If the card is an Epidemic card, call activeEpidemic method in the [[GameBoard|GameBoard Class]]. If the card is not an Epidemic card, add it to players hand and remove the card from player deck.
 
+##Getters and Setters
+These are used to change variables or to get the value of these variables.
+
 [[Click here to return to the home page.|Home]]

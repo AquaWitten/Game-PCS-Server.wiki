@@ -18,7 +18,7 @@ When the client performs an action, an String containing details about the actio
 Changes are then sent to all clients using the [[Message class object|Message Class]].
 
 ## doInfection
-Calls the drawInfection method in the [[GameBoard object|GameBoard Class]] a number of times based on the value of the getInfectionRate method in the[[ infectionMarker object|InfectionMarker Class]].
+Calls the drawInfection method in the [[GameBoard object|GameBoard Class]] a number of times based on the value of the getInfectionRate method in the [[infectionMarker object|InfectionMarker Class]].
 
 ##sendMessageToOtherClients
 This method runs through a for loop and sends the same instance of the message class to each client. This is done to insure that all clients have the most up to date information on the [[GameBoard object|GameBoard Class]]
